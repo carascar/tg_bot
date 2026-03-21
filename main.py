@@ -3,10 +3,10 @@ import requests
 import os
 from dotenv import load_dotenv
 
-TOKEN = os.getenv('TOKEN')
+
 load_dotenv()
+TOKEN = os.getenv('TOKEN')
 bot = TeleBot(token=TOKEN)
-chat_id = 1054108168
 URL = 'https://api.thecatapi.com/v1/images/search'
 
 
